@@ -1,4 +1,4 @@
-# Welcome to the Expense-Management-System Wiki!
+Welcome to the Expense-Management-System Wiki!
 
 ## About
 
